@@ -35,7 +35,7 @@
     call("intake_status").then((s) => {
       document.querySelectorAll("[data-when]").forEach((n) => { n.hidden = n.dataset.when !== (s.open ? "open" : "waitlist"); });
       if (s.opens) document.querySelectorAll("[data-opens]").forEach((n) => { n.textContent = s.opens; });
-    }).catch(() => {}); // the page already reads correctly for the waitlist
+    }).catch(() => {}); // the page already reads correctly: we are open
 
     form.addEventListener("submit", async (e) => {
       e.preventDefault();
