@@ -171,10 +171,10 @@
   function brief(v) {
     const form = el("form", { className: "form p-brief", noValidate: true },
       el("h3", { textContent: "The essentials" }), v.questions.filter((q) => q.required).map((q) => question(q, v.brief[q.id])),
-      el("h3", { textContent: "Makes your first version better" }), p("Skip anything that doesn't fit.", "form__note"),
+      el("h3", { textContent: "Helpful extras" }), p("Skip anything that doesn't fit.", "form__note"),
       v.questions.filter((q) => !q.required).map((q) => question(q, v.brief[q.id])), files(v),
       p("Please don't send passwords, card numbers or customer records.", "form__note"),
-      el("div", { className: "p-row" }, el("button", { type: "submit", className: "btn btn--primary", textContent: v.brief_done ? "Save my answers" : "I'm done" }), el("span", { id: "p-saved", className: "form__note", role: "status" })));
+      el("div", { className: "p-row" }, el("button", { type: "submit", className: "btn btn--primary", textContent: v.brief_done ? "Save my answers" : "Submit my answers" }), el("span", { id: "p-saved", className: "form__note", role: "status" })));
     form.addEventListener("input", (e) => { if (e.target.type !== "file") saveSoon(); });
     form.addEventListener("submit", async (e) => {
       e.preventDefault(); clearTimeout(saveTimer);
@@ -188,7 +188,7 @@
 
   function option(v, key, title, price, detail) {
     return el("div", { className: "p-option" }, el("h3", { textContent: title }), p(price, "p-price"), p(detail),
-      v.quote.status === "Sent" && btn("Choose this", (b) => act(b, () => call("portal_choose", { p_token: token, p_quote: v.quote.id, p_option: key }))));
+      v.quote.status === "Sent" && btn("Choose this option", (b) => act(b, () => call("portal_choose", { p_token: token, p_quote: v.quote.id, p_option: key }))));
   }
 
   const later = (v) => el("details", { className: "p-later" }, el("summary", { textContent: "Change my answers" }), brief(v));
@@ -207,7 +207,7 @@
           p("Your 3 to 5 business days start when we have this.", "form__note")];
       }
       case "Prototype ready": {
-        const ask = el("div", { className: "p-row" }, btn("Approve it", () => { ask.replaceChildren(p("Is it right? Next we write your quote. Nothing is charged yet."), btn("Yes, approve it", (b) => act(b, () => call("portal_approve", { p_token: token }))), btn("Not yet", () => { shown = ""; refresh(); }, "ghost")); }));
+        const ask = el("div", { className: "p-row" }, btn("Approve this prototype", () => { ask.replaceChildren(p("Is it right? Next we write your quote. Nothing is charged yet."), btn("Yes, approve it", (b) => act(b, () => call("portal_approve", { p_token: token }))), btn("Not yet", () => { shown = ""; refresh(); }, "ghost")); }));
         return [h("Your prototype is ready."), p("Try it, on your phone too. Ask for as many changes as you need."), el("div", { className: "p-row" }, linkBtn("Open the prototype", v.prototype_url)), changesForm(), ask];
       }
       case "Changes requested": return [h("We have your changes."), p("We'll post a new version here."), el("div", { className: "p-row" }, linkBtn("Open the current version", v.prototype_url, "ghost"))];
@@ -223,7 +223,7 @@
       }
       case "In production": return [h("We're building the finished version."), p("We'll tell you here when it's ready to launch."), ...pay(v)];
       case "Ready to launch": return [h("It's ready to launch."), ...(v.due_now ? pay(v) : [p("Nothing left for you to do. We're putting it live.")])];
-      case "Launched": return [h("You're live."), v.live_url && el("div", { className: "p-row" }, linkBtn("Open it", v.live_url)), ...(v.due_now ? pay(v) : [p("Need something changed? Write to us below.")])];
+      case "Launched": return [h("Your project is live."), v.live_url && el("div", { className: "p-row" }, linkBtn("Open your project", v.live_url)), ...(v.due_now ? pay(v) : [p("Need something changed? Write to us below.")])];
       default: return [h("This request is closed."), p("Want to pick it up again? Email us and we'll reopen it.")];
     }
   }
