@@ -1,0 +1,122 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Your Project — QIW</title>
+  <meta name="description" content="Your private QIW project page." />
+  <meta name="robots" content="noindex, nofollow" />
+  <meta name="theme-color" content="#0A0A0A" />
+  <link rel="canonical" href="https://hearthqiw.online/project.html" />
+
+  <!-- Open Graph -->
+  <meta property="og:title" content="Your Project — QIW" />
+  <meta property="og:description" content="Your private QIW project page." />
+  <meta property="og:image" content="https://hearthqiw.online/assets/brand/og-image-1200x630.png" />
+  <meta property="og:type" content="website" />
+  <meta property="og:url" content="https://hearthqiw.online/project.html" />
+  <!-- Twitter -->
+  <meta name="twitter:card" content="summary_large_image" />
+  <meta name="twitter:title" content="Your Project — QIW" />
+  <meta name="twitter:description" content="Your private QIW project page." />
+  <meta name="twitter:image" content="https://hearthqiw.online/assets/brand/og-image-1200x630.png" />
+
+  <link rel="icon" type="image/svg+xml" href="assets/brand/favicon.svg" />
+  <link rel="apple-touch-icon" href="assets/brand/apple-touch-icon.png" />
+
+  <!-- Fonts: Cinzel (display) + Inter (body) — Google Fonts -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@500;600;700&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet" />
+
+  <meta name="referrer" content="no-referrer" />
+  <link rel="stylesheet" href="styles/tokens.css" />
+  <link rel="stylesheet" href="styles/reset.css" />
+  <link rel="stylesheet" href="styles/global.css" />
+  <link rel="stylesheet" href="styles/components.css" />
+</head>
+<body>
+  <a class="skip-link" href="#main">Skip to content</a>
+
+  <header class="nav">
+    <div class="container nav__inner">
+      <a class="brand" href="index.html" aria-label="QIW home">
+        <img src="assets/brand/qiw-emblem-reversed.svg" class="brand__mark" width="38" height="44" alt="" /><span class="brand__name">QIW</span>
+      </a>
+      <nav class="nav__links" aria-label="Primary">
+        <a href="index.html#products">Products</a>
+        <a href="services.html">Services</a>
+        <a href="contact.html">Contact</a>
+      </nav>
+      <div class="nav__cta">
+        <a class="btn btn--primary" href="start.html">Start a Project</a>
+      </div>
+    </div>
+  </header>
+
+  <main id="main">
+    <section class="project" id="project">
+      <div class="container">
+        <p id="p-loading" role="status">Opening your project…</p>
+        <noscript><p>This page needs JavaScript. You can also email us at quantumintelligenceworks@gmail.com.</p></noscript>
+
+        <div id="p-missing" hidden>
+          <h1>We can't open that project.</h1>
+          <p id="p-missing-text"></p>
+          <div class="p-row"><a class="btn btn--primary" href="start.html">Start a project</a><a class="btn btn--ghost" href="contact.html">Contact us</a></div>
+        </div>
+
+        <div id="p-body" hidden>
+          <p class="tag">Your Project</p>
+          <h1 id="p-title"></h1>
+          <p id="p-sub"></p>
+          <ol id="p-steps" class="p-steps" aria-label="Progress"></ol>
+          <div id="p-status" class="form__status" role="status"></div>
+          <div class="p-grid">
+            <div id="p-action" class="p-card"></div>
+            <div>
+              <h2>Messages</h2>
+              <ul id="p-messages" class="p-messages"></ul>
+              <form id="p-write" class="form">
+                <div class="form__field">
+                  <label for="p-message">Write to us</label>
+                  <textarea id="p-message" rows="3" maxlength="3000"></textarea>
+                </div>
+                <button class="btn btn--ghost" type="submit">Send</button>
+              </form>
+            </div>
+          </div>
+          <div id="p-history"></div>
+          <p class="p-private">This page is private to you. Anyone with the link can see it, so keep it safe. <button id="p-copy" type="button" class="p-link">Copy my link</button></p>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <div class="container footer__grid">
+      <div>
+        <a class="brand" href="index.html" aria-label="QIW home">
+          <img src="assets/brand/qiw-emblem-reversed.svg" class="brand__mark" width="38" height="44" alt="" /><span class="brand__name">QIW</span>
+        </a>
+        <p class="footer__tagline">Built by students inspired by the same background — engineering, finance, and the conviction that the next operating layer of business is intelligent.</p>
+        <nav class="footer__links" aria-label="Footer">
+          <a href="hearth/">Hearth</a>
+          <a href="services.html">Services</a>
+          <a href="contact.html">Contact</a>
+        </nav>
+      </div>
+      <div class="footer__meta">
+        <b>QIW — Quantum Intelligence Works.</b><br>
+        Engineering the Future of Intelligence.<br>
+        <a href="mailto:quantumintelligenceworks@gmail.com">quantumintelligenceworks@gmail.com</a><br>
+        Sales <a href="tel:+12193235295">(219) 323-5295</a><br>
+        Business <a href="tel:+12196084623">(219) 608-4623</a><br>
+        © 2026 Quantum Intelligence Works LLC. All rights reserved.
+      </div>
+    </div>
+  </footer>
+
+  <script src="assets/js/requests.js" defer></script>
+</body>
+</html>

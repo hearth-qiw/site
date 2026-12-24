@@ -1,0 +1,218 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Start a Project — QIW</title>
+  <meta name="description" content="Tell QIW what you need built. Get a free first prototype of your website, app or business system, and pay only after you approve it." />
+  <meta name="robots" content="index, follow" />
+  <meta name="theme-color" content="#0A0A0A" />
+  <link rel="canonical" href="https://hearthqiw.online/start.html" />
+
+  <!-- Open Graph -->
+  <meta property="og:title" content="Start a Project — QIW" />
+  <meta property="og:description" content="Tell QIW what you need built. Get a free first prototype of your website, app or business system, and pay only after you approve it." />
+  <meta property="og:image" content="https://hearthqiw.online/assets/brand/og-image-1200x630.png" />
+  <meta property="og:type" content="website" />
+  <meta property="og:url" content="https://hearthqiw.online/start.html" />
+  <!-- Twitter -->
+  <meta name="twitter:card" content="summary_large_image" />
+  <meta name="twitter:title" content="Start a Project — QIW" />
+  <meta name="twitter:description" content="Tell QIW what you need built. Get a free first prototype of your website, app or business system, and pay only after you approve it." />
+  <meta name="twitter:image" content="https://hearthqiw.online/assets/brand/og-image-1200x630.png" />
+
+  <link rel="icon" type="image/svg+xml" href="assets/brand/favicon.svg" />
+  <link rel="apple-touch-icon" href="assets/brand/apple-touch-icon.png" />
+
+  <!-- Fonts: Cinzel (display) + Inter (body) — Google Fonts -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@500;600;700&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet" />
+
+  <link rel="stylesheet" href="styles/tokens.css" />
+  <link rel="stylesheet" href="styles/reset.css" />
+  <link rel="stylesheet" href="styles/global.css" />
+  <link rel="stylesheet" href="styles/components.css" />
+</head>
+<body>
+  <a class="skip-link" href="#main">Skip to content</a>
+
+  <header class="nav">
+    <div class="container nav__inner">
+      <a class="brand" href="index.html" aria-label="QIW home">
+        <img src="assets/brand/qiw-emblem-reversed.svg" class="brand__mark" width="38" height="44" alt="" /><span class="brand__name">QIW</span>
+      </a>
+      <nav class="nav__links" aria-label="Primary">
+        <a href="index.html#products">Products</a>
+        <a href="services.html">Services</a>
+        <a href="contact.html">Contact</a>
+      </nav>
+      <div class="nav__cta">
+        <a class="btn btn--primary" href="start.html" aria-current="page">Start a Project</a>
+      </div>
+    </div>
+  </header>
+
+  <main id="main">
+    <section class="page-hero">
+      <div class="container">
+        <p class="tag">Start a Project</p>
+        <h1>See it before you pay for it.</h1>
+        <p data-when="open" hidden>Send this form, then answer a few questions about your business. Your first prototype is ready 3 to 5 business days later, and it's free. Change it until it's right, then we send a quote made for you.</p>
+        <p data-when="waitlist">Tell us what you need and join the list. We start new projects in <span data-opens>summer 2027</span>. Your first prototype comes 3 to 5 business days after your turn starts, and it's free.</p>
+      </div>
+    </section>
+
+    <section>
+      <div class="container">
+        <div class="intake">
+          <h2 id="start-title">What should we build?</h2>
+          <div id="start-status" class="form__status" role="status" tabindex="-1"></div>
+          <form id="start-form" class="form" aria-labelledby="start-title" action="https://formspree.io/f/xpqejrjo" method="POST">
+            <input type="hidden" name="_subject" value="New project request (QIW website)" />
+            <input type="text" name="_gotcha" style="display:none" tabindex="-1" autocomplete="off" aria-hidden="true" />
+
+            <fieldset class="form__choices">
+              <legend>I need</legend>
+              <div class="choice-grid">
+                <label class="choice">
+                  <input type="radio" name="service" value="Website Build" required />
+                  <span><b>A website</b><small>New, or a better one</small></span>
+                </label>
+                <label class="choice">
+                  <input type="radio" name="service" value="App Build" />
+                  <span><b>An app</b><small>Booking, portals, internal tools</small></span>
+                </label>
+                <label class="choice">
+                  <input type="radio" name="service" value="Business Infrastructure" />
+                  <span><b>Business systems</b><small>Connect and secure the tools you use</small></span>
+                </label>
+                <label class="choice">
+                  <input type="radio" name="service" value="Not sure yet" />
+                  <span><b>I'm not sure yet</b><small>Describe the problem, we'll suggest</small></span>
+                </label>
+              </div>
+            </fieldset>
+
+            <div class="form__field">
+              <label for="s-message">What do you need it to do?</label>
+              <textarea id="s-message" name="message" rows="5" required minlength="10" maxlength="4000" placeholder="For example: customers should be able to see our work, get a price and book a time."></textarea>
+            </div>
+            <div class="form__field">
+              <label for="s-link">Your current website or page (optional)</label>
+              <input id="s-link" name="current_link" type="text" inputmode="url" autocomplete="url" maxlength="300" />
+            </div>
+            <div class="form__field">
+              <label for="s-market">Kind of business</label>
+              <select id="s-market" name="market" required>
+                <option value="" selected disabled>Choose one</option>
+                <option>Local trade or service</option>
+                <option>Restaurant, salon or shop</option>
+                <option>Startup or student project</option>
+                <option>Care, nonprofit or public body</option>
+                <option>Something else</option>
+              </select>
+            </div>
+            <div class="form__row">
+              <div class="form__field">
+                <label for="s-name">Your name</label>
+                <input id="s-name" name="name" type="text" autocomplete="name" required maxlength="120" />
+              </div>
+              <div class="form__field">
+                <label for="s-business">Business (optional)</label>
+                <input id="s-business" name="business" type="text" autocomplete="organization" maxlength="160" />
+              </div>
+            </div>
+            <div class="form__row">
+              <div class="form__field">
+                <label for="s-email">Email</label>
+                <input id="s-email" name="email" type="email" autocomplete="email" required maxlength="200" />
+              </div>
+              <div class="form__field">
+                <label for="s-phone">Phone (optional)</label>
+                <input id="s-phone" name="phone" type="tel" autocomplete="tel" maxlength="40" />
+              </div>
+            </div>
+            <div class="form__row">
+              <div class="form__field">
+                <label for="s-reach">Best way to reach you</label>
+                <select id="s-reach" name="preferred_contact">
+                  <option selected>Email</option>
+                  <option>Phone call</option>
+                  <option>Text</option>
+                </select>
+              </div>
+              <div class="form__field">
+                <label for="s-heard">How did you find us? (optional)</label>
+                <select id="s-heard" name="heard_from">
+                  <option value="" selected>Choose one</option>
+                  <option>Search</option>
+                  <option>Social media</option>
+                  <option>Someone told me</option>
+                  <option>You contacted me</option>
+                  <option>An event</option>
+                  <option>Other</option>
+                </select>
+              </div>
+            </div>
+            <button class="btn btn--primary btn--lg" type="submit">Send my request</button>
+            <p class="form__note">You'll get a private page to follow your project. We use what you send only to answer you and build your project.</p>
+          </form>
+        </div>
+      </div>
+    </section>
+
+    <section>
+      <div class="container">
+        <div class="section-head">
+          <p class="tag">How It Works</p>
+          <h2>You approve it first. Then you pay.</h2>
+        </div>
+        <div class="steps">
+          <div class="step">
+            <p class="step__num">01 — Tell us</p>
+            <h3>Send the form.</h3>
+            <p>Then answer about five minutes of questions on your private page. The 3 to 5 business days start when you finish them.</p>
+          </div>
+          <div class="step">
+            <p class="step__num">02 — Try it</p>
+            <h3>Review a real prototype.</h3>
+            <p>Open it on your phone and ask for changes until you approve it. There's no charge for this.</p>
+          </div>
+          <div class="step">
+            <p class="step__num">03 — Launch it</p>
+            <h3>Choose how to pay.</h3>
+            <p>Your quote fits your project: half now and half at launch, or a monthly plan. Then we finish it and put it live.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <div class="container footer__grid">
+      <div>
+        <a class="brand" href="index.html" aria-label="QIW home">
+          <img src="assets/brand/qiw-emblem-reversed.svg" class="brand__mark" width="38" height="44" alt="" /><span class="brand__name">QIW</span>
+        </a>
+        <p class="footer__tagline">Built by students inspired by the same background — engineering, finance, and the conviction that the next operating layer of business is intelligent.</p>
+        <nav class="footer__links" aria-label="Footer">
+          <a href="hearth/">Hearth</a>
+          <a href="services.html">Services</a>
+          <a href="contact.html">Contact</a>
+        </nav>
+      </div>
+      <div class="footer__meta">
+        <b>QIW — Quantum Intelligence Works.</b><br>
+        Engineering the Future of Intelligence.<br>
+        <a href="mailto:quantumintelligenceworks@gmail.com">quantumintelligenceworks@gmail.com</a><br>
+        Sales <a href="tel:+12193235295">(219) 323-5295</a><br>
+        Business <a href="tel:+12196084623">(219) 608-4623</a><br>
+        © 2026 Quantum Intelligence Works LLC. All rights reserved.
+      </div>
+    </div>
+  </footer>
+
+  <script src="assets/js/requests.js" defer></script>
+</body>
+</html>
